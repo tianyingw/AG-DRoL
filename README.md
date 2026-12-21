@@ -2,6 +2,8 @@
 
 Alignment-guided distributionally robust learning for multi-source domain adaptation.
 
+Preprint (2026) · [arXiv:2612.14326](https://arxiv.org/abs/2612.14326)
+
 Install the dependencies with `python -m pip install -r requirements.txt`.
 Run Python from this directory or add it to your Python import path. The
 release was checked with Python 3.12, NumPy 1.26.4, SciPy 1.13.1, pandas
